@@ -27,7 +27,7 @@ ansible-core>=2.16.7
 # we need to pin at v5 or newer. However, v5.0.0 had an internal
 # dependency issue so we must use the bugfix release as the actual
 # lower bound.
-molecule>=5.0.1
+molecule>=26.6.0
 molecule-plugins[docker]
 pre-commit
 pytest-testinfra
